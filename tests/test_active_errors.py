@@ -48,6 +48,8 @@ async def test_no_errors(hass: HomeAssistant, config_entry, mock_api) -> None:
     assert sensor(hass).state == "0"
     assert sensor(hass).attributes["errors"] == []
     assert sensor(hass).attributes["friendly_name"] == "Home Active Errors"
+    # A count, so Home Assistant shows a graph and keeps long-term statistics
+    assert sensor(hass).attributes["state_class"] == "measurement"
 
 
 async def test_active_errors(

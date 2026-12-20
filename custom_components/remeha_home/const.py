@@ -86,6 +86,7 @@ APPLIANCE_SENSOR_TYPES = [
         key="activeErrors",
         name="Active Errors",
         icon="mdi:alert-circle-outline",
+        state_class=SensorStateClass.MEASUREMENT,
     ),
     SensorEntityDescription(
         key="outdoorTemperatureInformation.applianceOutdoorTemperature",
